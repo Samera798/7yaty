@@ -11,7 +11,7 @@
     :root {
       --bg: #07101f;
       --bg-2: #122645;
-      --card: rgba(14, 28, 52, 0.84);
+      --card: rgba(14, 28, 52, 0.86);
       --cream: #f4f7fb;
       --muted: #b8c9e0;
       --gold: #e8c87d;
@@ -37,7 +37,6 @@
       z-index: 1;
     }
 
-    /* Overlays */
     .overlay {
       position: fixed;
       inset: 0;
@@ -120,7 +119,7 @@
     .btn-gold {
       background: linear-gradient(135deg, #d8a74a, #f5d88f);
       color: #09172e;
-      box-shadow: 0 10px 25px rgba(240, 201, 122, 0.25);
+      box-shadow: 0 10px 25px rgba(232, 200, 125, 0.25);
     }
     .btn-ghost {
       background: rgba(255, 255, 255, 0.08);
@@ -131,18 +130,6 @@
       background: var(--gold);
       color: #09172e;
       border-color: var(--gold);
-    }
-
-    .hint-pill {
-      display: inline-block;
-      margin-bottom: 12px;
-      padding: 5px 14px;
-      border-radius: 999px;
-      background: rgba(240, 201, 122, 0.12);
-      border: 1px dashed var(--gold);
-      color: var(--gold);
-      font-size: 0.84rem;
-      cursor: pointer;
     }
     .error-msg { color: #ff9eb5; font-size: 0.88rem; min-height: 22px; margin-bottom: 8px; }
 
@@ -165,7 +152,6 @@
       50% { transform: translateY(-6px); }
     }
 
-    /* Main Container */
     .container {
       max-width: 860px;
       margin: 0 auto;
@@ -240,14 +226,13 @@
       margin-bottom: 18px;
     }
 
-    /* Love Letter */
     .letter-card {
       font-family: "Amiri", serif;
       font-size: 1.32rem;
       line-height: 2;
       padding: 22px 18px;
       border-radius: 22px;
-      background: rgba(255, 245, 234, 0.04);
+      background: rgba(244, 247, 251, 0.04);
       border: 1px dashed var(--gold);
       white-space: pre-wrap;
       min-height: 150px;
@@ -260,7 +245,6 @@
       flex-wrap: wrap;
     }
 
-    /* Message Jar */
     .jar-wrap {
       display: flex;
       flex-direction: column;
@@ -270,7 +254,7 @@
     .jar-icon {
       font-size: 4.5rem;
       cursor: pointer;
-      filter: drop-shadow(0 12px 24px rgba(240, 201, 122, 0.25));
+      filter: drop-shadow(0 12px 24px rgba(232, 200, 125, 0.25));
       transition: transform 0.2s ease;
       user-select: none;
     }
@@ -281,7 +265,7 @@
       min-height: 92px;
       padding: 18px;
       border-radius: 20px;
-      background: rgba(255, 245, 234, 0.06);
+      background: rgba(244, 247, 251, 0.06);
       border: 1px solid var(--border);
       font-family: "Amiri", serif;
       font-size: 1.28rem;
@@ -291,7 +275,6 @@
       justify-content: center;
     }
 
-    /* Scratch Cards */
     .scratch-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -326,7 +309,6 @@
       touch-action: none;
     }
 
-    /* Vinyl Music Player */
     .player-card {
       display: flex;
       flex-direction: column;
@@ -337,7 +319,7 @@
       width: 120px;
       height: 120px;
       border-radius: 50%;
-      background: radial-gradient(circle, var(--gold) 0 18%, #1c1c1c 19% 40%, #0d0d0d 41% 100%);
+      background: radial-gradient(circle, var(--gold) 0 18%, #1c2d4a 19% 40%, #091324 41% 100%);
       border: 3px solid var(--gold);
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
       display: flex;
@@ -370,11 +352,10 @@
     }
     .track-btn.active {
       border-color: var(--gold);
-      background: rgba(240, 201, 122, 0.14);
+      background: rgba(232, 200, 125, 0.14);
       color: var(--gold);
     }
 
-    /* Photos Deck + 2x2 Grid */
     .deck-wrap {
       display: flex;
       flex-direction: column;
@@ -384,7 +365,7 @@
     .photo-card {
       width: 100%;
       max-width: 340px;
-      background: #fff5ea;
+      background: #f4f7fb;
       color: #0f213d;
       padding: 12px 12px 18px;
       border-radius: 18px;
@@ -427,11 +408,10 @@
       background: #0f213d;
     }
 
-    /* Doodle Pad */
     .doodle-canvas {
       width: 100%;
       height: 240px;
-      background: #fffaf2;
+      background: #f8fafc;
       border-radius: 20px;
       border: 2px solid var(--gold);
       touch-action: none;
@@ -446,7 +426,6 @@
       cursor: pointer;
     }
 
-    /* Wish Box */
     .wish-input {
       width: 100%;
       min-height: 90px;
@@ -467,12 +446,11 @@
     .wish-item {
       padding: 12px 14px;
       border-radius: 14px;
-      background: rgba(240, 201, 122, 0.08);
+      background: rgba(232, 200, 125, 0.08);
       border: 1px solid var(--border);
       font-size: 0.92rem;
     }
 
-    /* Floating Music Toggle */
     #musicToggle {
       position: fixed;
       bottom: 16px;
@@ -529,7 +507,7 @@
     <section class="hero">
       <div class="badge">H &amp; S ✨</div>
       <h1>حسين &amp; سميرة — سنة جديدة 2027</h1>
-      <p>العدّاد التنازلي لبداية سنتنا الجديدة سوا</p>
+      <p>الوقت اللي مرّ من 1/11/2026 الساعة 11:00 صباحاً</p>
       <div class="counter-grid">
         <div class="counter-box"><div class="counter-num" id="cDays">0</div><div class="counter-label">يوم</div></div>
         <div class="counter-box"><div class="counter-num" id="cHours">0</div><div class="counter-label">ساعة</div></div>
@@ -541,7 +519,6 @@
       </div>
     </section>
 
-    <!-- Love Letter -->
     <section class="panel">
       <h2 class="section-title">💌 رسالة سميرة لحسين</h2>
       <div id="letterBox" class="letter-card"></div>
@@ -551,44 +528,41 @@
       </div>
     </section>
 
-    <!-- Interactive Message Jar -->
     <section class="panel">
       <h2 class="section-title">🫙 برطمان الرسايل</h2>
-      <p class="section-sub">اختار المود واضغطي على البرطمان عشان تسحب رسالة</p>
+      <p class="section-sub">اختاري المود واضغطي على البرطمان عشان تسحبي رسالة</p>
       <div class="jar-wrap">
         <div class="actions-row" id="moodBtns">
           <button type="button" class="btn btn-ghost active" data-mood="love">❤️ حب</button>
-          <button type="button" class="btn btn-ghost" data-mood="laugh"> الضحك</button>
-          <button type="button" class="btn btn-ghost" data-mood="calm">الوعد</button>
+          <button type="button" class="btn btn-ghost" data-mood="laugh">😂 ضحك</button>
+          <button type="button" class="btn btn-ghost" data-mood="calm">🤍 طمأنينة</button>
         </div>
         <div class="jar-icon" id="jarBtn" title="اضغط لسحب رسالة">🫙</div>
-        <div class="jar-note" id="jarNote">اضغط على البرطمان وشوفي رسالتك...</div>
+        <div class="jar-note" id="jarNote">اضغطي على البرطمان وشوفي رسالتك...</div>
       </div>
     </section>
 
-    <!-- Scratch Cards -->
     <section class="panel">
       <h2 class="section-title">✨ كروت الخربشة الذهبية</h2>
-      <p class="section-sub">اخربش الطبقة الذهبية بصبعك أو الماوس عشان تقرئي الكلام المخفي</p>
+      <p class="section-sub">اخربشي الطبقة الذهبية بصبعك أو الماوس عشان تقرئي الكلام المخفي</p>
       <div class="scratch-grid">
         <div class="scratch-card">
-          <div class="scratch-secret">بحبك اوي ي سي حسين❤️</div>
+          <div class="scratch-secret">وجودك في حياتي هو أحلى هدية دخلت بيها 2027 ❤️</div>
           <canvas class="scratch-canvas"></canvas>
         </div>
         <div class="scratch-card">
-          <div class="scratch-secret">احلي حد يدخل معايا 2027 ✨</div>
+          <div class="scratch-secret">وعد إن 2027 هتكون سنة ضحك ونجاح وإيدينا في إيد بعض ✨</div>
           <canvas class="scratch-canvas"></canvas>
         </div>
         <div class="scratch-card">
-          <div class="scratch-secret">مهما يحصل مش هسيبك ابدا 🤍</div>
+          <div class="scratch-secret">مهما الدنيا تكبر، مكانك دايماً في قلبي ثابت يا حسين 🤍</div>
           <canvas class="scratch-canvas"></canvas>
         </div>
       </div>
     </section>
 
-    <!-- Vinyl Music Player -->
     <section class="panel">
-      <h2 class="section-title">🎵 أغاني </h2>
+      <h2 class="section-title">🎵 أغاني حسين &amp; سميرة</h2>
       <p class="section-sub">حطّي ملفات الأغاني في فولدر <code>audio/</code> بنفس الأسماء دي أو عدّليها في الكود</p>
       <div class="player-card">
         <div class="vinyl" id="vinyl">🎵</div>
@@ -602,7 +576,6 @@
       </div>
     </section>
 
-    <!-- Photos Deck + Grid (4 Favorite Photos) -->
     <section class="panel">
       <h2 class="section-title">📸 أكتر 4 صور بحبهم</h2>
       <div class="actions-row" style="margin-bottom:14px;">
@@ -610,7 +583,7 @@
       </div>
       <div class="deck-wrap" id="deckWrap">
         <div class="photo-card" id="photoCard">
-          <img id="deckImg" src="images/s1.jpg" alt=" بحبهم اوي" />
+          <img id="deckImg" src="images/s1.jpg" alt="ذكرى حسين وسميرة" />
           <div class="photo-caption" id="deckCaption"></div>
         </div>
         <div class="actions-row">
@@ -622,13 +595,12 @@
       <div class="gallery-grid" id="galleryGrid"></div>
     </section>
 
-    <!-- Doodle Pad -->
     <section class="panel">
-      <h2 class="section-title">🎨ابدع ي فشتي</h2>
+      <h2 class="section-title">🎨 ارسم لـ سميرة حاجة للذكرى</h2>
       <canvas id="doodleCanvas" class="doodle-canvas"></canvas>
       <div class="actions-row">
-        <button type="button" class="color-dot" data-color="#9e1b32" style="background:#9e1b32;"></button>
-        <button type="button" class="color-dot" data-color="#2b0913" style="background:#2b0913;"></button>
+        <button type="button" class="color-dot" data-color="#1d4e89" style="background:#1d4e89;"></button>
+        <button type="button" class="color-dot" data-color="#09172e" style="background:#09172e;"></button>
         <button type="button" class="color-dot" data-color="#d8a74a" style="background:#d8a74a;"></button>
         <button type="button" class="color-dot" data-color="#2563eb" style="background:#2563eb;"></button>
         <button type="button" id="clearDoodleBtn" class="btn btn-ghost">مسح</button>
@@ -636,10 +608,9 @@
       </div>
     </section>
 
-    <!-- New Year Wish Box -->
     <section class="panel">
       <h2 class="section-title">📝 صندوق أمنيات 2027</h2>
-      <p class="section-sub">اكتب أمنية لينا في السنة الجديدة وهتتحفظ في جهازك</p>
+      <p class="section-sub">اكتبي أمنية لينا في السنة الجديدة وهتتحفظ في جهازك</p>
       <textarea id="wishInput" class="wish-input" placeholder="اكتبي أمنيتك هنا..."></textarea>
       <div class="actions-row">
         <button type="button" id="saveWishBtn" class="btn btn-gold">ختم وحفظ الأمنية ✨</button>
@@ -653,10 +624,10 @@
 
   <script>
     document.addEventListener("DOMContentLoaded", () => {
-      // ===== 1. Snow & Fireworks Canvas =====
+      // 1. Snow & Fireworks Canvas
       const canvas = document.getElementById("fxCanvas");
       const ctx = canvas.getContext("2d");
-      let w, h, flakes = [], sparks = [];
+      let w = 0, h = 0, flakes = [], sparks = [];
 
       const resizeFx = () => {
         w = canvas.width = window.innerWidth;
@@ -674,7 +645,7 @@
       function launchFirework() {
         const cx = Math.random() * w * 0.8 + w * 0.1;
         const cy = Math.random() * h * 0.4 + h * 0.1;
-        const colors = ["#f0c97a", "#ff8fab", "#fff5ea", "#ffd166"];
+        const colors = ["#e8c87d", "#93c5fd", "#f4f7fb", "#ffd166"];
         const c = colors[Math.floor(Math.random() * colors.length)];
         for (let i = 0; i < 34; i++) {
           const angle = (Math.PI * 2 * i) / 34;
@@ -689,7 +660,7 @@
 
       (function animateFx() {
         ctx.clearRect(0, 0, w, h);
-        ctx.fillStyle = "rgba(255, 245, 234, 0.55)";
+        ctx.fillStyle = "rgba(244, 247, 251, 0.55)";
         flakes.forEach((f) => {
           ctx.beginPath();
           ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
@@ -713,7 +684,7 @@
         requestAnimationFrame(animateFx);
       })();
 
-      // ===== 2. Passcode Gate (3\4\2009) =====
+      // 2. Passcode Gate (hidden 12/10/2009)
       const lockScreen = document.getElementById("lockScreen");
       const envelopeScreen = document.getElementById("envelopeScreen");
       const passInput = document.getElementById("passInput");
@@ -740,10 +711,10 @@
       document.getElementById("unlockBtn").addEventListener("click", checkPass);
       passInput.addEventListener("keydown", (e) => { if (e.key === "Enter") checkPass(); });
 
-      // ===== 3. New Year 2027 Countdown =====
-      const targetMs = new Date("2026-11-01T00:00:00").getTime();
+      // 3. Count-up Timer from 1/11/2026 11:00 AM
+      const startMs = new Date("2026-11-01T11:00:00").getTime();
       function updateCounter() {
-        const diff = Math.max(0, targetMs - Date.now() - startMs);
+        const diff = Math.max(0, Date.now() - startMs);
         document.getElementById("cDays").textContent = Math.floor(diff / 86400000);
         document.getElementById("cHours").textContent = Math.floor((diff % 86400000) / 3600000);
         document.getElementById("cMins").textContent = Math.floor((diff % 3600000) / 60000);
@@ -752,7 +723,7 @@
       updateCounter();
       setInterval(updateCounter, 1000);
 
-      // ===== 4. Love Letter =====
+      // 4. Love Letter
       const LETTER = `بص بقي ي سيدي بحبك اوي اوي ي سونه لو بتشوفها ممكن نكون مع بعض وقتها المهم عايزه اقولك اني بجد بقيت بعشقك بجد بحبك اوي مش عارفه ايه الحب ده اول مره احب كدا وبجد بقيت بتوحشني كتير اوي ومش قادره انسي الصراحه المقابله بتاعتنا اخر مره رجعت سرحانه ومبسوطه اوي مع انك نصاب بس عجبني برضو انا مش هبعد عنك ابدا يعني مينفعش حد يلاقي كل الحلويات ويسبها عيب حتي وايه بقي اغنيه (ده انت الراجل اللي انا بحلم........) مش عارفه اكتب اللي بعدها بس المهم يعني بحب شكلك اوي وبحب صوتك وبحب ضحكتك اوي يارب تدوم علطول يارب بحب اقعد ابص في صورك اوي بحب اتكلم معاك بحب كل حاجه فيك مش عارفه اقول ايه تاني بس ليك حضن وبوسه بعد ما تشوف الويب ده افتكر ان رمضان جي يعني انت بتاعي كدا كدا شهر صوم وصلاه بص هصلي الثنه عشانك بذات مش عايزاك تزعل ابدا لو زعلتك في يوم من غيرما اقصد بحبك اوي اوي ي عيوني`;
       let typeTimer = null;
       const letterBox = document.getElementById("letterBox");
@@ -772,11 +743,11 @@
         letterBox.textContent = LETTER;
       });
 
-      // ===== 5. Vinyl Music Player =====
+      // 5. Vinyl Music Player
       const tracks = [
-        { title: " حبيبي", src: "audio/song1.mp3" },
-        { title: "بحبك اوي", src: "audio/song2.mp3" },
-        { title: "عمري ما اسيبك", src: "audio/song3.mp3" }
+        { title: "أغنية 1 (audio/song1.mp3)", src: "audio/song1.mp3" },
+        { title: "أغنية 2 (audio/song2.mp3)", src: "audio/song2.mp3" },
+        { title: "أغنية 3 (audio/song3.mp3)", src: "audio/song3.mp3" }
       ];
       let trackIdx = 0;
       const audio = document.getElementById("bgAudio");
@@ -806,15 +777,23 @@
       function loadTrack(i, autoPlay = false) {
         trackIdx = (i + tracks.length) % tracks.length;
         audio.src = tracks[trackIdx].src;
-        nowPlaying.textContent = `${tracks[trackIdx].title} (${tracks[trackIdx].src})`;
+        nowPlaying.textContent = tracks[trackIdx].title;
         renderTracks();
-        if (autoPlay) audio.play().then(updatePlayerUI).catch(updatePlayerUI);
+        if (autoPlay) {
+          const p = audio.play();
+          if (p && typeof p.then === "function") p.then(updatePlayerUI).catch(updatePlayerUI);
+        }
       }
       loadTrack(0, false);
 
       const togglePlay = () => {
-        if (audio.paused) audio.play().then(updatePlayerUI).catch(updatePlayerUI);
-        else { audio.pause(); updatePlayerUI(); }
+        if (audio.paused) {
+          const p = audio.play();
+          if (p && typeof p.then === "function") p.then(updatePlayerUI).catch(updatePlayerUI);
+        } else {
+          audio.pause();
+          updatePlayerUI();
+        }
       };
       playPauseBtn.addEventListener("click", togglePlay);
       musicToggle.addEventListener("click", togglePlay);
@@ -822,30 +801,35 @@
       document.getElementById("prevTrackBtn").addEventListener("click", () => loadTrack(trackIdx - 1, true));
       audio.addEventListener("ended", () => loadTrack(trackIdx + 1, true));
 
-      document.getElementById("openEnvelopeBtn").addEventListener("click", () => {
-        envelopeScreen.classList.add("hidden");
-        typeLetter();
-        launchFirework();
-        musicToggle.style.display = "inline-flex";
-        audio.play().then(updatePlayerUI).catch(updatePlayerUI);
-      });
+      const openEnvelopeBtn = document.getElementById("openEnvelopeBtn");
+      if (openEnvelopeBtn) {
+        openEnvelopeBtn.addEventListener("click", () => {
+          envelopeScreen.classList.add("hidden");
+          envelopeScreen.style.display = "none";
+          try { typeLetter(); } catch (_) { letterBox.textContent = LETTER; }
+          try { launchFirework(); } catch (_) {}
+          musicToggle.style.display = "inline-flex";
+          const p = audio.play();
+          if (p && typeof p.then === "function") p.then(updatePlayerUI).catch(updatePlayerUI);
+        });
+      }
 
-      // ===== 6. Interactive Message Jar =====
+      // 6. Interactive Message Jar
       const jarMessages = {
         love: [
-          "ي سونه بحبك اوي اوي ",
-          " بحب شكلك اوي اوي  ",
-          "2027 هتبدأ وأنا متأكده إنك أغلى حد في حياتي."
+          "يا حسين، وجودك بيخلي يومي أهدى وأحلى من غير أي سبب.",
+          "بحبك في كل تفاصيلك الكبيرة والصغيرة.",
+          "2027 هتبدأ وأنا متأكد إنك أغلى حد في حياتي."
         ],
         laugh: [
-          " ايه يولاه الضحكه الحلوه دي   ",
+          "اعترف إنك مبتعرفش تبطّل ضحك لما بنهزر 😂",
           "الرخامة بتاعتك أحلى حاجة في اليوم أصلاً!",
-          "الصراحه موضوع انك هتبقي اقرع مفرحني اني ممكن اضربك عليها واجري."
+          "لو في مسابقة أكتر واحد بيوحشني، إنت كسبتها من زمان."
         ],
         calm: [
-          " عمري ما هسيبك ابدا يبطتي ",
+          "متقلقش من بكرة، كل حاجة هتعدّي وأنا جنبك 🤍",
           "ربنا يريح بالك ويكتبلك الخير في كل خطوة.",
-          "إنتي أشطر وأجمل مما تتخيل."
+          "خد نفس عميق، إنت أشطر وأجمل مما تتخيل."
         ]
       };
       let currentMood = "love";
@@ -862,7 +846,7 @@
         jarNote.textContent = list[Math.floor(Math.random() * list.length)];
       });
 
-      // ===== 7. Scratch-Off Cards =====
+      // 7. Scratch-Off Cards
       document.querySelectorAll(".scratch-canvas").forEach((sc) => {
         const sctx = sc.getContext("2d");
         const initScratch = () => {
@@ -877,7 +861,7 @@
           sctx.fillStyle = "#09172e";
           sctx.font = "bold 16px Cairo, sans-serif";
           sctx.textAlign = "center";
-          sctx.fillText("اخربش هنا ✨", sc.width / 2, sc.height / 2 + 6);
+          sctx.fillText("اخربشي هنا ✨", sc.width / 2, sc.height / 2 + 6);
         };
         initScratch();
         let scratching = false;
@@ -892,17 +876,18 @@
         };
         sc.addEventListener("mousedown", (e) => { scratching = true; scratchAt(e); });
         sc.addEventListener("mousemove", scratchAt);
-        window.addEventListener("mouseup", () => { scratching = false; }); 
+        window.addEventListener("mouseup", () => { scratching = false; });
+        sc.addEventListener("touchstart", (e) => { scratching = true; scratchAt(e); }, { passive: true });
         sc.addEventListener("touchmove", scratchAt, { passive: true });
         window.addEventListener("touchend", () => { scratching = false; });
       });
 
-      // ===== 8. Photos Deck + Grid (4 Favorite Photos) =====
+      // 8. Photos Deck + Grid
       const photos = [
-        { src: "images/s1.jpg", caption: "احلي ضحكه والله " },
-        { src: "images/s2.jpg", caption: "اول حاجه تعملها دي" },
-        { src: "images/s3.jpg", caption: "الله علي العضله مش بحسد ها" },
-        { src: "images/s4.jpg", caption: "هيغمي عليا اها " }
+        { src: "images/s1.jpg", caption: "أحلى صورة لينا — حسين & سميرة" },
+        { src: "images/s2.jpg", caption: "سوا دايماً في كل خطوة" },
+        { src: "images/s3.jpg", caption: "ضحكة من القلب" },
+        { src: "images/s4.jpg", caption: "ذكرى غالية في 2027" }
       ];
       let pIdx = 0;
       const deckImg = document.getElementById("deckImg");
@@ -932,7 +917,7 @@
         e.target.textContent = showGrid ? "عرض الصور ككروت" : "عرض الـ 4 صور كشبكة";
       });
 
-      // ===== 9. Doodle Pad =====
+      // 9. Doodle Pad
       const doodle = document.getElementById("doodleCanvas");
       const dctx = doodle.getContext("2d");
       let drawColor = "#1d4e89";
@@ -940,7 +925,7 @@
       const setupDoodle = () => {
         doodle.width = doodle.offsetWidth || 600;
         doodle.height = 240;
-        dctx.fillStyle = "#fffaf2";
+        dctx.fillStyle = "#f8fafc";
         dctx.fillRect(0, 0, doodle.width, doodle.height);
       };
       setupDoodle();
@@ -993,7 +978,7 @@
         a.click();
       });
 
-      // ===== 10. Wish Box (localStorage) =====
+      // 10. Wish Box
       const WISH_KEY = "hussein_samera_wishes_2027";
       const wishInput = document.getElementById("wishInput");
       const wishList = document.getElementById("wishList");
