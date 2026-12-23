@@ -554,33 +554,33 @@
     <!-- Interactive Message Jar -->
     <section class="panel">
       <h2 class="section-title">🫙 برطمان الرسايل</h2>
-      <p class="section-sub">اختاري المود واضغطي على البرطمان عشان تسحبي رسالة</p>
+      <p class="section-sub">اختار المود واضغطي على البرطمان عشان تسحب رسالة</p>
       <div class="jar-wrap">
         <div class="actions-row" id="moodBtns">
           <button type="button" class="btn btn-ghost active" data-mood="love">❤️ حب</button>
-          <button type="button" class="btn btn-ghost" data-mood="laugh">😂 ضحك</button>
-          <button type="button" class="btn btn-ghost" data-mood="calm">🤍 طمأنينة</button>
+          <button type="button" class="btn btn-ghost" data-mood="laugh"> الضحك</button>
+          <button type="button" class="btn btn-ghost" data-mood="calm">الوعد</button>
         </div>
         <div class="jar-icon" id="jarBtn" title="اضغط لسحب رسالة">🫙</div>
-        <div class="jar-note" id="jarNote">اضغطي على البرطمان وشوفي رسالتك...</div>
+        <div class="jar-note" id="jarNote">اضغط على البرطمان وشوفي رسالتك...</div>
       </div>
     </section>
 
     <!-- Scratch Cards -->
     <section class="panel">
       <h2 class="section-title">✨ كروت الخربشة الذهبية</h2>
-      <p class="section-sub">اخربشي الطبقة الذهبية بصبعك أو الماوس عشان تقرئي الكلام المخفي</p>
+      <p class="section-sub">اخربش الطبقة الذهبية بصبعك أو الماوس عشان تقرئي الكلام المخفي</p>
       <div class="scratch-grid">
         <div class="scratch-card">
-          <div class="scratch-secret">وجودك في حياتي هو أحلى هدية دخلت بيها 2027 ❤️</div>
+          <div class="scratch-secret">بحبك اوي ي سي حسين❤️</div>
           <canvas class="scratch-canvas"></canvas>
         </div>
         <div class="scratch-card">
-          <div class="scratch-secret">وعد إن 2027 هتكون سنة ضحك ونجاح وإيدينا في إيد بعض ✨</div>
+          <div class="scratch-secret">احلي حد يدخل معايا 2027 ✨</div>
           <canvas class="scratch-canvas"></canvas>
         </div>
         <div class="scratch-card">
-          <div class="scratch-secret">مهما الدنيا تكبر، مكانك دايماً في قلبي ثابت يا سميرة 🤍</div>
+          <div class="scratch-secret">مهما يحصل مش هسيبك ابدا 🤍</div>
           <canvas class="scratch-canvas"></canvas>
         </div>
       </div>
@@ -588,7 +588,7 @@
 
     <!-- Vinyl Music Player -->
     <section class="panel">
-      <h2 class="section-title">🎵 أغاني حسين &amp; سميرة</h2>
+      <h2 class="section-title">🎵 أغاني </h2>
       <p class="section-sub">حطّي ملفات الأغاني في فولدر <code>audio/</code> بنفس الأسماء دي أو عدّليها في الكود</p>
       <div class="player-card">
         <div class="vinyl" id="vinyl">🎵</div>
@@ -610,7 +610,7 @@
       </div>
       <div class="deck-wrap" id="deckWrap">
         <div class="photo-card" id="photoCard">
-          <img id="deckImg" src="images/s1.jpg" alt="ذكرى حسين وسميرة" />
+          <img id="deckImg" src="images/s1.jpg" alt=" بحبهم اوي" />
           <div class="photo-caption" id="deckCaption"></div>
         </div>
         <div class="actions-row">
@@ -624,7 +624,7 @@
 
     <!-- Doodle Pad -->
     <section class="panel">
-      <h2 class="section-title">🎨 ارسم لـ سميرة حاجة للذكرى</h2>
+      <h2 class="section-title">🎨ابدع ي فشتي</h2>
       <canvas id="doodleCanvas" class="doodle-canvas"></canvas>
       <div class="actions-row">
         <button type="button" class="color-dot" data-color="#9e1b32" style="background:#9e1b32;"></button>
@@ -639,7 +639,7 @@
     <!-- New Year Wish Box -->
     <section class="panel">
       <h2 class="section-title">📝 صندوق أمنيات 2027</h2>
-      <p class="section-sub">اكتبي أمنية لينا في السنة الجديدة وهتتحفظ في جهازك</p>
+      <p class="section-sub">اكتب أمنية لينا في السنة الجديدة وهتتحفظ في جهازك</p>
       <textarea id="wishInput" class="wish-input" placeholder="اكتبي أمنيتك هنا..."></textarea>
       <div class="actions-row">
         <button type="button" id="saveWishBtn" class="btn btn-gold">ختم وحفظ الأمنية ✨</button>
@@ -741,9 +741,9 @@
       passInput.addEventListener("keydown", (e) => { if (e.key === "Enter") checkPass(); });
 
       // ===== 3. New Year 2027 Countdown =====
-      const targetMs = new Date("2027-01-01T00:00:00").getTime();
+      const targetMs = new Date("2026-11-01T00:00:00").getTime();
       function updateCounter() {
-        const diff = Math.max(0, targetMs - Date.now());
+        const diff = Math.max(0, targetMs - Date.now() - startMs);
         document.getElementById("cDays").textContent = Math.floor(diff / 86400000);
         document.getElementById("cHours").textContent = Math.floor((diff % 86400000) / 3600000);
         document.getElementById("cMins").textContent = Math.floor((diff % 3600000) / 60000);
@@ -774,9 +774,9 @@
 
       // ===== 5. Vinyl Music Player =====
       const tracks = [
-        { title: "أغنية 1 (بدّليها باسم أغنيتك)", src: "audio/song1.mp3" },
-        { title: "أغنية 2 (بدّليها باسم أغنيتك)", src: "audio/song2.mp3" },
-        { title: "أغنية 3 (بدّليها باسم أغنيتك)", src: "audio/song3.mp3" }
+        { title: " حبيبي", src: "audio/song1.mp3" },
+        { title: "بحبك اوي", src: "audio/song2.mp3" },
+        { title: "عمري ما اسيبك", src: "audio/song3.mp3" }
       ];
       let trackIdx = 0;
       const audio = document.getElementById("bgAudio");
@@ -833,19 +833,19 @@
       // ===== 6. Interactive Message Jar =====
       const jarMessages = {
         love: [
-          "يا سميرة، وجودك بيخلي يومي أهدى وأحلى من غير أي سبب.",
-          "بحبك في كل تفاصيلك الكبيرة والصغيرة.",
-          "2027 هتبدأ وأنا متأكد إنك أغلى حد في حياتي."
+          "ي سونه بحبك اوي اوي ",
+          " بحب شكلك اوي اوي  ",
+          "2027 هتبدأ وأنا متأكده إنك أغلى حد في حياتي."
         ],
         laugh: [
-          "اعترفي إنك مبتعرفيش تبطّلي ضحك لما بنهزر 😂",
+          " ايه يولاه الضحكه الحلوه دي   ",
           "الرخامة بتاعتك أحلى حاجة في اليوم أصلاً!",
-          "لو في مسابقة أكتر واحدة بتوحشني، إنتي كسبتيها من زمان."
+          "الصراحه موضوع انك هتبقي اقرع مفرحني اني ممكن اضربك عليها واجري."
         ],
         calm: [
-          "متقلقيش من بكرة، كل حاجة هتعدّي وأنا جنبك 🤍",
+          " عمري ما هسيبك ابدا يبطتي ",
           "ربنا يريح بالك ويكتبلك الخير في كل خطوة.",
-          "خدي نفس عميق، إنتي أشطر وأجمل مما تتخيلي."
+          "إنتي أشطر وأجمل مما تتخيل."
         ]
       };
       let currentMood = "love";
@@ -877,7 +877,7 @@
           sctx.fillStyle = "#09172e";
           sctx.font = "bold 16px Cairo, sans-serif";
           sctx.textAlign = "center";
-          sctx.fillText("اخربشي هنا ✨", sc.width / 2, sc.height / 2 + 6);
+          sctx.fillText("اخربش هنا ✨", sc.width / 2, sc.height / 2 + 6);
         };
         initScratch();
         let scratching = false;
@@ -892,18 +892,17 @@
         };
         sc.addEventListener("mousedown", (e) => { scratching = true; scratchAt(e); });
         sc.addEventListener("mousemove", scratchAt);
-        window.addEventListener("mouseup", () => { scratching = false; });
-        sc.addEventListener("touchstart", (e) => { scratching = true; scratchAt(e); }, { passive: true });
+        window.addEventListener("mouseup", () => { scratching = false; }); 
         sc.addEventListener("touchmove", scratchAt, { passive: true });
         window.addEventListener("touchend", () => { scratching = false; });
       });
 
       // ===== 8. Photos Deck + Grid (4 Favorite Photos) =====
       const photos = [
-        { src: "images/s1.jpg", caption: "أحلى صورة لينا — حسين & سميرة" },
-        { src: "images/s2.jpg", caption: "سوا دايماً في كل خطوة" },
-        { src: "images/s3.jpg", caption: "ضحكة من القلب" },
-        { src: "images/s4.jpg", caption: "ذكرى غالية في 2027" }
+        { src: "images/s1.jpg", caption: "احلي ضحكه والله " },
+        { src: "images/s2.jpg", caption: "اول حاجه تعملها دي" },
+        { src: "images/s3.jpg", caption: "الله علي العضله مش بحسد ها" },
+        { src: "images/s4.jpg", caption: "هيغمي عليا اها " }
       ];
       let pIdx = 0;
       const deckImg = document.getElementById("deckImg");
